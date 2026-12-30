@@ -1,0 +1,20 @@
+# Change these to match your profile.
+title_include: [python, data, backend, machine learning, software engineer]   # [] = any title
+title_exclude: [senior, staff, principal, lead, manager, director]
+locations: [india, hyderabad, bengaluru, bangalore, vijayawada, chennai, pune, remote]
+
+min_score: 70          # prepare a pack only at or above this match
+max_jobs_per_run: 10   # keeps you inside free API limits
+pause_seconds: 10
+
+# Job search across many sites (needs free Adzuna keys)
+adzuna:
+  country: in
+  where: ""            # example: Hyderabad
+  queries: [python developer, data analyst]
+
+# Company career boards. Use the name from the URL, for example
+# boards.greenhouse.io/NAME, jobs.lever.co/NAME, jobs.ashbyhq.com/NAME
+greenhouse: []
+lever: []
+ashby: []
